@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "8000:8000"
+    # .env is optional: without it the app starts in demo mode.
+    env_file:
+      - path: .env
+        required: false
+    restart: unless-stopped

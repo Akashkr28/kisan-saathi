@@ -1,0 +1,23 @@
+{
+  "_note": "SAMPLE DATA for the prototype demo. Prices are illustrative (Rs per quintal), not live. Production would pull from the data.gov.in Agmarknet API.",
+  "date": "demo",
+  "mandis": {
+    "lasalgaon": {"name_en": "Lasalgaon (Nashik, Maharashtra)", "name_hi": "लासलगांव (नासिक)"},
+    "azadpur": {"name_en": "Azadpur (Delhi)", "name_hi": "आज़ादपुर (दिल्ली)"},
+    "indore": {"name_en": "Indore (Madhya Pradesh)", "name_hi": "इंदौर"},
+    "guntur": {"name_en": "Guntur (Andhra Pradesh)", "name_hi": "गुंटूर"},
+    "kanpur": {"name_en": "Kanpur (Uttar Pradesh)", "name_hi": "कानपुर"}
+  },
+  "crops": {
+    "onion":   {"name_hi": "प्याज",   "prices": {"lasalgaon": [2150, 2080], "azadpur": [2400, 2450], "indore": [2050, 2000], "guntur": [2300, 2250], "kanpur": [2250, 2300]}},
+    "tomato":  {"name_hi": "टमाटर",  "prices": {"lasalgaon": [1600, 1750], "azadpur": [1900, 1850], "indore": [1500, 1550], "guntur": [1400, 1450], "kanpur": [1700, 1650]}},
+    "potato":  {"name_hi": "आलू",    "prices": {"lasalgaon": [1500, 1500], "azadpur": [1450, 1400], "indore": [1350, 1380], "guntur": [1600, 1580], "kanpur": [1200, 1180]}},
+    "wheat":   {"name_hi": "गेहूं",   "prices": {"lasalgaon": [2650, 2640], "azadpur": [2720, 2700], "indore": [2600, 2610], "guntur": [2750, 2750], "kanpur": [2580, 2560]}},
+    "soybean": {"name_hi": "सोयाबीन", "prices": {"lasalgaon": [4450, 4400], "azadpur": [4600, 4600], "indore": [4520, 4480], "guntur": [4500, 4520], "kanpur": [4400, 4420]}},
+    "chilli":  {"name_hi": "मिर्च",   "prices": {"lasalgaon": [9800, 9700], "azadpur": [11000, 10800], "indore": [9500, 9600], "guntur": [12500, 12200], "kanpur": [10200, 10300]}},
+    "cotton":  {"name_hi": "कपास",   "prices": {"lasalgaon": [7100, 7050], "azadpur": [7300, 7300], "indore": [7000, 6950], "guntur": [7200, 7250], "kanpur": [6900, 6900]}},
+    "gram":    {"name_hi": "चना",    "prices": {"lasalgaon": [5600, 5550], "azadpur": [5800, 5750], "indore": [5650, 5700], "guntur": [5500, 5500], "kanpur": [5700, 5680]}},
+    "mustard": {"name_hi": "सरसों",  "prices": {"lasalgaon": [5900, 5880], "azadpur": [6100, 6050], "indore": [5950, 5900], "guntur": [5800, 5800], "kanpur": [6000, 6020]}},
+    "maize":   {"name_hi": "मक्का",  "prices": {"lasalgaon": [2100, 2080], "azadpur": [2250, 2200], "indore": [2050, 2070], "guntur": [2150, 2150], "kanpur": [2000, 1980]}}
+  }
+}
