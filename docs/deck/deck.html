@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kisan Saathi – Pitch Deck</title>
+<style>
+  @page { size: 1280px 720px; margin: 0; }
+  :root {
+    --green: #1f5d3a; --green-2: #2f7d4f; --leaf: #e7f3ea; --wheat: #f6efe0;
+    --ink: #1b1f1c; --muted: #5c665f; --accent: #d9822b; --red: #c0392b; --line: #dfe5df;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { font-family: -apple-system, "Helvetica Neue", "Kohinoor Devanagari", "Noto Sans Devanagari", Arial, sans-serif;
+         color: var(--ink); -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+  .slide { width: 1280px; height: 720px; padding: 56px 72px; position: relative; overflow: hidden;
+           background: var(--wheat); page-break-after: always; display: flex; flex-direction: column; }
+  .slide:last-child { page-break-after: auto; }
+  .kicker { font-size: 15px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  h1 { font-size: 64px; line-height: 1.05; color: var(--green); }
+  h2 { font-size: 40px; line-height: 1.15; color: var(--green); margin-bottom: 28px; }
+  h3 { font-size: 22px; color: var(--green); margin-bottom: 8px; }
+  p, li { font-size: 21px; line-height: 1.45; }
+  .muted { color: var(--muted); }
+  .footer { position: absolute; left: 72px; right: 72px; bottom: 24px; display: flex; justify-content: space-between;
+            font-size: 13px; color: var(--muted); }
+  .row { display: flex; gap: 36px; flex: 1; min-height: 0; }
+  .col { flex: 1; min-width: 0; }
+  .card { background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 22px 24px; }
+  .phone { border-radius: 28px; border: 8px solid #1b1f1c; overflow: hidden; background: #fff;
+           box-shadow: 0 14px 34px #0003; height: 100%; }
+  .phone img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: top; }
+  ul.clean { list-style: none; }
+  ul.clean li { padding-left: 30px; position: relative; margin-bottom: 12px; }
+  ul.clean li::before { content: "●"; position: absolute; left: 4px; top: 1px; color: var(--green-2); font-size: 16px; }
+  .big { font-size: 76px; font-weight: 800; color: var(--green); line-height: 1; }
+  table { width: 100%; border-collapse: collapse; background: #fff; border-radius: 14px; overflow: hidden; }
+  th, td { text-align: left; padding: 11px 16px; font-size: 17px; border-bottom: 1px solid var(--line); vertical-align: top; }
+  th { background: var(--green); color: #fff; font-size: 15px; letter-spacing: .04em; }
+  td:first-child { font-weight: 700; }
+  .pill { display: inline-block; background: var(--leaf); color: var(--green); font-weight: 700; border-radius: 99px;
+          padding: 4px 14px; font-size: 15px; }
+</style>
+</head>
+<body>
+
+<!-- 1. Title -->
+<section class="slide" style="background: var(--green); color: #fff;">
+  <div class="row" style="align-items: center;">
+    <div class="col" style="flex: 1.6;">
+      <div class="kicker" style="color: #f3c58a;">Build for Bharat · Round 2 · Livelihoods and small business</div>
+      <h1 style="color: #fff; font-size: 80px;">Kisan Saathi</h1>
+      <p style="font-size: 34px; margin: 6px 0 26px; opacity: .9;">किसान साथी</p>
+      <p style="font-size: 28px; line-height: 1.35; max-width: 640px;">A voice-first farming advisor for India's small farmers.
+        <b>Ask in your own language and hear the answer.</b></p>
+      <p style="margin-top: 36px; font-size: 19px; opacity: .85;">Akash Kumar Singh · github.com/Akashkr28/kisan-saathi</p>
+    </div>
+    <div class="col" style="flex: 0 0 290px; height: 600px;">
+      <div class="phone"><img src="img/1-home.jpg" alt="Kisan Saathi home screen"></div>
+    </div>
+  </div>
+</section>
+
+<!-- 2. Problem -->
+<section class="slide">
+  <div class="kicker">The problem</div>
+  <h2>Farmers make high-stakes decisions without trusted advice they can use</h2>
+  <div class="row">
+    <div class="col" style="flex: 0 0 380px;">
+      <div class="card" style="height: 100%; display: flex; flex-direction: column; justify-content: center;">
+        <div class="big">14.6 cr</div>
+        <p class="muted" style="margin: 6px 0 26px;">farm holdings in India</p>
+        <div class="big">86%</div>
+        <p class="muted" style="margin-top: 6px;">are small or marginal, under 2 hectares<br><span style="font-size: 15px;">Agriculture Census 2015–16</span></p>
+      </div>
+    </div>
+    <div class="col">
+      <h3>When a pest hits or prices swing, they need an answer today. Today they rely on:</h3>
+      <ul class="clean" style="margin: 14px 0 26px;">
+        <li>The <b>pesticide seller</b>, who earns more when they spray more</li>
+        <li>A <b>neighbour's guess</b>, or a helpline that is often busy</li>
+        <li><b>Agri apps that are text-heavy</b>, mostly in English or formal Hindi, and assume the user reads comfortably</li>
+      </ul>
+      <div class="card" style="background: #fdecea; border-color: #f5c6c0;">
+        <p><b>Result:</b> wrong or extra spraying, crop loss caught too late, and selling at a poor price.</p>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>2</span></div>
+</section>
+
+<!-- 3. Users -->
+<section class="slide">
+  <div class="kicker">Our users</div>
+  <h2>Built for the farmers that text apps leave out</h2>
+  <div class="row">
+    <div class="col">
+      <div class="card" style="height: 100%;">
+        <h3>Ramesh, 52 · tomato farmer near Nashik</h3>
+        <ul class="clean" style="margin-top: 14px;">
+          <li>1.5 acres, a basic Android phone</li>
+          <li>Speaks Marathi and Hindi, reads slowly</li>
+          <li>Asks: <i>"What's wrong with my crop, and what do I do now?"</i></li>
+          <li>Asks: <i>"Where do I get the best price today?"</i></li>
+        </ul>
+        <p class="muted" style="margin-top: 18px;">Also: older farmers, women farmers and first-time smartphone users.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card" style="height: 100%; background: var(--leaf); border-color: #cfe5d5;">
+        <h3>Why voice is the right interface</h3>
+        <ul class="clean" style="margin-top: 14px;">
+          <li><b>No literacy needed</b>, no typing, no script barrier</li>
+          <li><b>Hands stay free</b> in the field</li>
+          <li><b>Faster:</b> a problem described in 20 seconds that could never be typed</li>
+          <li><b>Natural:</b> farmers already ask for advice by talking</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>3</span></div>
+</section>
+
+<!-- 4. Solution -->
+<section class="slide">
+  <div class="kicker">The solution: one core flow, voice in and voice out</div>
+  <h2 style="margin-bottom: 22px;">Speak the problem, answer one question, hear what to do</h2>
+  <div class="row">
+    <div class="col" style="flex: 1.15;">
+      <ul class="clean">
+        <li><b>1 · Tap and speak:</b> <i>"मेरे टमाटर के पत्ते पीले होकर मुड़ रहे हैं"</i></li>
+        <li><b>2 · Saathi asks a follow-up by voice</b> (how long, how much of the field, any white insects?). The mic re-opens by itself, so it stays hands-free.</li>
+        <li><b>3 · Spoken answer:</b> likely cause, low-cost steps first, dose per litre and a safety note. 🔁 Repeat, 🐢 slow, and a short checklist on screen.</li>
+        <li><b>4 · Escalate:</b> severe or unsure? A one-tap call to the Kisan Call Centre (1800-180-1551).</li>
+      </ul>
+      <p class="muted" style="margin-top: 8px;">Also answers <b>mandi prices</b> and <b>scheme questions</b> (PM-KISAN, crop insurance, KCC) in 7 languages.</p>
+    </div>
+    <div class="col" style="flex: 0 0 236px;"><div class="phone"><img src="img/2-followup.jpg" alt="Follow-up question"></div></div>
+    <div class="col" style="flex: 0 0 236px;"><div class="phone"><img src="img/3-answer.jpg" alt="Spoken answer with checklist"></div></div>
+  </div>
+  <div class="footer"><span>Kisan Saathi · real screenshots, AI mode</span><span>4</span></div>
+</section>
+
+<!-- 5. How it works -->
+<section class="slide">
+  <div class="kicker">How it works</div>
+  <h2>A simple stack that runs with one command</h2>
+  <div style="display: flex; align-items: stretch; gap: 14px; margin-bottom: 30px;">
+    <div class="card" style="flex: 1; text-align: center;"><h3>🎤 Voice in</h3><p style="font-size: 17px;">Browser speech recognition<br>hi · mr · te · ta · bn · pa · en</p></div>
+    <div style="align-self: center; font-size: 30px; color: var(--green);">→</div>
+    <div class="card" style="flex: 1; text-align: center;"><h3>⚙️ FastAPI</h3><p style="font-size: 17px;">Conversation, language,<br>home mandi</p></div>
+    <div style="align-self: center; font-size: 30px; color: var(--green);">→</div>
+    <div class="card" style="flex: 1.3; text-align: center; background: var(--leaf);"><h3>🧠 Claude</h3><p style="font-size: 17px;">Agronomist persona, grounded in mandi data and a scheme knowledge base. Returns structured JSON.</p></div>
+    <div style="align-self: center; font-size: 30px; color: var(--green);">→</div>
+    <div class="card" style="flex: 1; text-align: center;"><h3>🔊 Voice out</h3><p style="font-size: 17px;">Text-to-speech in the<br>same language</p></div>
+  </div>
+  <div class="row">
+    <div class="col">
+      <h3>Safety rules built into the prompt</h3>
+      <ul class="clean"><li>At most 2 follow-up questions</li><li>Low-cost and organic steps first; <b>no brand names</b></li><li>Honest escalation when unsure</li></ul>
+    </div>
+    <div class="col">
+      <h3>Built to run anywhere</h3>
+      <ul class="clean"><li><code>docker compose up</code> starts everything</li><li><b>Demo mode</b> works with no API key</li><li>Mobile-first, large buttons, high contrast for sunlight</li></ul>
+    </div>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>5</span></div>
+</section>
+
+<!-- 6. Dependencies -->
+<section class="slide">
+  <div class="kicker">What it depends on</div>
+  <h2 style="margin-bottom: 20px;">From prototype to production</h2>
+  <table>
+    <tr><th>DEPENDENCY</th><th>PROTOTYPE (TODAY)</th><th>PRODUCTION</th></tr>
+    <tr><td>Speech in / out</td><td>Browser Web Speech API (Chrome)</td><td>Indic models (AI4Bharat / Bhashini), work on weak networks</td></tr>
+    <tr><td>Reasoning</td><td>Claude API</td><td>Claude + an agronomy knowledge base checked by experts</td></tr>
+    <tr><td>Mandi prices</td><td>Sample data</td><td>data.gov.in Agmarknet API (live)</td></tr>
+    <tr><td>Schemes</td><td>Small curated knowledge base</td><td>Official portals, refreshed regularly</td></tr>
+    <tr><td>Reach</td><td>Smartphone web app</td><td>+ IVR phone line for basic phones, WhatsApp voice notes</td></tr>
+    <tr><td>Trust</td><td>Escalation button</td><td>Weekly KVK expert review of answers, farmer feedback</td></tr>
+  </table>
+  <p style="margin-top: 22px; font-size: 19px;"><b>Key risks:</b> wrong advice (addressed by expert review, cautious prompts and escalation) · speech accuracy for dialects · patchy connectivity</p>
+  <div class="footer"><span>Kisan Saathi</span><span>6</span></div>
+</section>
+
+<!-- 7. Launch plan -->
+<section class="slide">
+  <div class="kicker">Launch plan</div>
+  <h2>Start small with experts, then scale through farmer groups</h2>
+  <div class="row" style="gap: 18px; flex: 0 0 auto; align-items: stretch; margin-top: 20px;">
+    <div class="col card"><span class="pill">Month 1</span><h3 style="margin-top: 14px;">Pilot</h3><p style="font-size: 18px;">50–100 farmers in 3–4 villages of one district. A Krishi Vigyan Kendra expert reviews answers every week.</p></div>
+    <div class="col card"><span class="pill">Months 2–3</span><h3 style="margin-top: 14px;">Harden</h3><p style="font-size: 18px;">Indic speech models, live Agmarknet prices, an IVR phone line, local crop calendars.</p></div>
+    <div class="col card"><span class="pill">Months 4–6</span><h3 style="margin-top: 14px;">Scale</h3><p style="font-size: 18px;">Onboard farmers through FPOs, KVKs and cooperatives in person; spread through WhatsApp groups.</p></div>
+    <div class="col card" style="background: var(--leaf);"><span class="pill" style="background: #fff;">Ongoing</span><h3 style="margin-top: 14px;">Sustain</h3><p style="font-size: 18px;">Free for farmers. Funded by FPO and state agriculture department partnerships and CSR.</p></div>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>7</span></div>
+</section>
+
+<!-- 8. Metrics + ask -->
+<section class="slide">
+  <div class="kicker">How we'll know it works</div>
+  <h2>Success measures for the pilot</h2>
+  <div class="row" style="flex: 0 0 auto; gap: 18px; margin-bottom: 30px;">
+    <div class="col card"><h3>Usage</h3><p style="font-size: 18px;">Weekly active farmers; repeat use after month 1</p></div>
+    <div class="col card"><h3>Quality</h3><p style="font-size: 18px;">85%+ of crop advice rated correct and safe by the KVK expert</p></div>
+    <div class="col card"><h3>Understanding</h3><p style="font-size: 18px;">Farmer can repeat back what to do after one listen</p></div>
+    <div class="col card"><h3>Money</h3><p style="font-size: 18px;">Pesticide spend, crop loss and sale price vs. a comparison group</p></div>
+  </div>
+  <div class="card" style="background: var(--green); color: #fff; border: 0;">
+    <p style="font-size: 26px;"><b>Our ask:</b> pilot partners (an FPO and a KVK) and access to Bhashini speech APIs.</p>
+    <p style="font-size: 19px; margin-top: 10px; opacity: .9;">Code: github.com/Akashkr28/kisan-saathi · Run: <code>docker compose up</code></p>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>8</span></div>
+</section>
+
+</body>
+</html>
