@@ -50,7 +50,9 @@ async def ask(req: AskRequest):
     try:
         result = await run_in_threadpool(advisor.ask, history, req.language, req.home_mandi)
     except advisor.AdvisorError as e:
-        raise HTTPException(502, str(e)) from e
+        # AI unavailable (outage, rate limit, bad key): keep the farmer served with offline answers.
+        result = demo.answer(history, req.language, req.home_mandi)
+        return {**result, "mode": "offline", "notice": f"AI unavailable ({e}) – showing offline answer."}
     return {**result, "mode": "ai"}
 
 

@@ -148,6 +148,7 @@ async function send(text) {
     const data = await res.json().catch(() => ({}));
     typing.remove();
     if (!res.ok) throw new Error(data.detail || `Server error ${res.status}`);
+    if (data.notice) showBanner(data.notice);
 
     state.history.push({
       role: "saathi", text: data.reply, intent: data.intent, asking_follow_up: data.asking_follow_up,

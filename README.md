@@ -86,7 +86,7 @@ app/
   data/              Sample mandi prices + scheme knowledge base
   static/            index.html, style.css, app.js (voice UI)
 Dockerfile
-compose.yaml
+docker-compose.yml
 .env.example
 ```
 

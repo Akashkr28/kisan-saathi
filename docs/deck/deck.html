@@ -37,6 +37,8 @@
   th, td { text-align: left; padding: 11px 16px; font-size: 17px; border-bottom: 1px solid var(--line); vertical-align: top; }
   th { background: var(--green); color: #fff; font-size: 15px; letter-spacing: .04em; }
   td:first-child { font-weight: 700; }
+  .s3 p, .s3 li { font-size: 18px; }
+  .s3 ul.clean li { margin-bottom: 9px; }
   .pill { display: inline-block; background: var(--leaf); color: var(--green); font-weight: 700; border-radius: 99px;
           padding: 4px 14px; font-size: 15px; }
 </style>
@@ -89,7 +91,7 @@
 </section>
 
 <!-- 3. Users -->
-<section class="slide">
+<section class="slide s3">
   <div class="kicker">Our users</div>
   <h2>Built for the farmers that text apps leave out</h2>
   <div class="row">
@@ -103,6 +105,18 @@
           <li>Asks: <i>"Where do I get the best price today?"</i></li>
         </ul>
         <p class="muted" style="margin-top: 18px;">Also: older farmers, women farmers and first-time smartphone users.</p>
+      </div>
+    </div>
+    <div class="col">
+      <div class="card" style="height: 100%;">
+        <h3>How many users there could be</h3>
+        <ul class="clean" style="margin-top: 14px;">
+          <li><b>14.6 crore</b> farm holdings in India</li>
+          <li><b>~12.6 crore</b> are small or marginal (86%): our core users</li>
+          <li><b>Year-1 target:</b> 10,000 farmers through 20 farmer groups (FPOs)</li>
+          <li><b>Later:</b> an IVR phone line also reaches farmers without smartphones</li>
+        </ul>
+        <p class="muted" style="margin-top: 10px; font-size: 15px;">Source: Agriculture Census 2015–16</p>
       </div>
     </div>
     <div class="col">
@@ -183,6 +197,41 @@
   <div class="footer"><span>Kisan Saathi</span><span>6</span></div>
 </section>
 
+<!-- 6b. If services get costly or stop -->
+<section class="slide">
+  <div class="kicker">What it depends on · continued</div>
+  <h2 style="margin-bottom: 22px;">If a service gets costly or stops working</h2>
+  <div class="row" style="gap: 18px; flex: 0 0 auto;">
+    <div class="col card">
+      <h3>AI model (Claude) gets costly</h3>
+      <ul class="clean" style="margin-top: 10px;">
+        <li style="font-size: 18px;">The fixed knowledge base is prompt-cached, so each question sends little new text</li>
+        <li style="font-size: 18px;">Switch to a cheaper model with one setting (<code>CLAUDE_MODEL</code>)</li>
+        <li style="font-size: 18px;">Save answers to common questions (e.g. top 50 crop problems) and reuse them</li>
+      </ul>
+    </div>
+    <div class="col card">
+      <h3>AI model stops working</h3>
+      <ul class="clean" style="margin-top: 10px;">
+        <li style="font-size: 18px;"><b>Already built:</b> the app falls back to offline answers on its own (prices, schemes, common crop problems)</li>
+        <li style="font-size: 18px;">The Kisan Call Centre button is always there</li>
+        <li style="font-size: 18px;">The AI step is one module, so another provider can be swapped in</li>
+      </ul>
+    </div>
+  </div>
+  <div class="row" style="gap: 18px; flex: 0 0 auto; margin-top: 18px;">
+    <div class="col card">
+      <h3>Voice tools</h3>
+      <p style="font-size: 18px;">Today: free browser speech. If it gets limited, move to <b>Bhashini</b> (government, free) or open-source <b>AI4Bharat</b> models we can run ourselves.</p>
+    </div>
+    <div class="col card">
+      <h3>Mandi price data</h3>
+      <p style="font-size: 18px;">Government open data (Agmarknet), free. If it is down, show the last known price with its date.</p>
+    </div>
+  </div>
+  <div class="footer"><span>Kisan Saathi</span><span>7</span></div>
+</section>
+
 <!-- 7. Launch plan -->
 <section class="slide">
   <div class="kicker">Launch plan</div>
@@ -193,7 +242,7 @@
     <div class="col card"><span class="pill">Months 4–6</span><h3 style="margin-top: 14px;">Scale</h3><p style="font-size: 18px;">Onboard farmers through FPOs, KVKs and cooperatives in person; spread through WhatsApp groups.</p></div>
     <div class="col card" style="background: var(--leaf);"><span class="pill" style="background: #fff;">Ongoing</span><h3 style="margin-top: 14px;">Sustain</h3><p style="font-size: 18px;">Free for farmers. Funded by FPO and state agriculture department partnerships and CSR.</p></div>
   </div>
-  <div class="footer"><span>Kisan Saathi</span><span>7</span></div>
+  <div class="footer"><span>Kisan Saathi</span><span>8</span></div>
 </section>
 
 <!-- 8. Metrics + ask -->
@@ -210,7 +259,7 @@
     <p style="font-size: 26px;"><b>Our ask:</b> pilot partners (an FPO and a KVK) and access to Bhashini speech APIs.</p>
     <p style="font-size: 19px; margin-top: 10px; opacity: .9;">Code: github.com/Akashkr28/kisan-saathi · Run: <code>docker compose up</code></p>
   </div>
-  <div class="footer"><span>Kisan Saathi</span><span>8</span></div>
+  <div class="footer"><span>Kisan Saathi</span><span>9</span></div>
 </section>
 
 </body>
